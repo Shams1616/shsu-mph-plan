@@ -1,0 +1,9 @@
+Competency_ID,Type,Competency_Text,Concentration,Course_Number,Course_Title,Assessment_Name,Assessment_Type,Rubric_Link,Target_Pct_Meets,Last_Result_Pct,Term,Action_Needed
+D2.1,Foundational,"Apply epidemiological methods to settings and situations in public health practice",All,HLTH 5353,Epidemiology,,,,85,,,
+D2.2,Foundational,,All,,,,,,85,,,
+EPI1,Concentration,"Design an epidemiologic study to answer a population health question and justify design, sampling and measurement",Epidemiology,EPI-A,Intermediate Epidemiologic Methods,Study protocol,Written project,,85,,,
+EPI2,Concentration,"Estimate and interpret measures of frequency, association and impact including adjusted estimates",Epidemiology,EPI-A / EPI-C,,Analytic problem sets,Graded code,,85,,,
+EPI3,Concentration,"Evaluate bias, confounding and effect modification and apply methods to address them",Epidemiology,EPI-A,,Critical appraisal paper,Written,,85,,,
+EPI4,Concentration,"Design or evaluate a surveillance system and conduct an outbreak investigation",Epidemiology,EPI-B,Infectious Disease Epi & Surveillance,Surveillance evaluation + outbreak report,Written,,85,,,
+EPI5,Concentration,"Manage, analyze and document population health data with reproducible code",Epidemiology,EPI-C,Applied Epi Data Analysis,Reproducible analysis project,Code + report,,85,,,
+EPI6,Concentration,"Communicate epidemiologic findings and limitations to technical and lay audiences, including responsible use of emerging data/AI tools",Epidemiology,EPI-C / EPI-B,,Data brief + policy memo,Written,,85,,,
